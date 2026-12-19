@@ -29,7 +29,13 @@ estimates, not certifications of clarity.
 
 ## License
 
+This Source Code Form is subject to the terms of the Mozilla Public License, v. 2.0.
+If a copy of the MPL was not distributed with this file, you can obtain one at
+https://mozilla.org/MPL/2.0/. See LICENSE for the full license text.
+
+Brand names, logos, and trademarks are not licensed under MPL-2.0. See TRADEMARKS.md.
+
 The text of this skill (SKILL.md, the reference files, the examples,
-plain_check.py, and this notice) is available under the MIT license. The rule
+plain_check.py, and this notice) is available under MPL-2.0. The rule
 summaries are our own wording. They are not the official text of any
 standard named here.

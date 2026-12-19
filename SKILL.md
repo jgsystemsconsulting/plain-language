@@ -1,7 +1,7 @@
 ---
 name: plain-language
 description: Writes and rewrites text in plain language and checks it with scripts/plain_check.py. Use when the user asks for plain language, a plain rewrite, or a check against the Federal Plain Language Guidelines.
-license: MIT
+license: MPL-2.0
 source-specification: Federal Plain Language Guidelines (plainlanguage.gov, via the GSA GitHub archive) and ISO 24495-1:2023 Part 1, cited by number
 ---
 

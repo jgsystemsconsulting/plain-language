@@ -21,4 +21,4 @@ Status: shipped. Version 1.0, dated 2026-10-13; [RELEASE-NOTES.md](RELEASE-NOTES
 
 ## License
 
-MIT for the text of the skill and its scripts. See [NOTICE.md](NOTICE.md) for the sources this project builds on and the terms that apply to them.
+MPL-2.0 for the text of the skill and its scripts. See [LICENSE](LICENSE) for license terms, [TRADEMARKS.md](TRADEMARKS.md) for brand guidelines, and [NOTICE.md](NOTICE.md) for the sources this project builds on and the terms that apply to them.
